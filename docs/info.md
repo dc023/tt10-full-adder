@@ -1,20 +1,35 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+The 1-bit full adder is a combinational logic circuit
+that adds two binary inputs, A and B, together with
+a carry input, Cin.
+
+The circuit produces a sum output and a carry output.
+
+Sum = A XOR B XOR Cin
+
+Cout = (A AND B) OR (Cin AND (A XOR B))
+
+Full adders are fundamental building blocks of
+arithmetic logic units and multi-bit binary adders.
 
 ## How to test
 
-Explain how to use your project
+Apply all eight possible combinations of the inputs
+A, B, and Cin. Verify the sum and carry outputs
+against the following truth table.
+
+| A | B | Cin | Sum | Cout |
+|---|---|-----|-----|------|
+| 0 | 0 | 0   | 0   | 0    |
+| 0 | 0 | 1   | 1   | 0    |
+| 0 | 1 | 0   | 1   | 0    |
+| 0 | 1 | 1   | 0   | 1    |
+| 1 | 0 | 0   | 1   | 0    |
+| 1 | 0 | 1   | 0   | 1    |
+| 1 | 1 | 0   | 0   | 1    |
+| 1 | 1 | 1   | 1   | 1    |
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None.
